@@ -1,0 +1,36 @@
+{
+  "enabled": true,
+  "triggerMode": "smart",
+  "playSound": true,
+  "soundName": "Glass",
+  "timeoutSeconds": 240,
+  "notifyOnStop": true,
+  "stopToastSeconds": 6.0,
+  "enableDebugLog": false,
+  "antigravityBundleIds": [
+    "com.google.antigravity",
+    "com.google.antigravity.helper"
+  ],
+  "safeCommandPrefixes": [
+    "ls", "pwd", "cat", "head", "tail", "echo", "which", "where",
+    "wc", "stat", "file", "date", "uname", "whoami", "id",
+    "git status", "git diff", "git log", "git branch", "git show", "git rev-parse",
+    "rg ", "grep ", "find ", "fd ", "tree "
+  ],
+  "riskyCommandKeywords": [
+    "rm ", "rm\t", "sudo ", "chmod ", "chown ", "mv ", "kill ", "pkill ",
+    "git push", "git reset", "git checkout", "git clean", "git rebase",
+    "npm install", "npm publish", "npm run", "pnpm ", "yarn ", "npx ",
+    "pip install", "pip3 install", "brew ", "curl ", "wget ", "ssh ", "scp ",
+    "docker ", "kubectl ", "terraform ", "osascript ", "open ", "defaults write",
+    "launchctl ", "security ", "python", "node ", "bash ", "sh ", "zsh "
+  ],
+  "readOnlyTools": [
+    "read_file", "view_file", "list_dir", "find_by_name", "grep_search",
+    "search_web", "update_focus", "update_steps", "list_resources", "read_resource",
+    "list_plugin_accounts", "search_marketplace",
+    "mcp_agy-fast_fast_batch_search",
+    "mcp_agy-fast_fast_quick_outline",
+    "mcp_agy-fast_fast_read_slices"
+  ]
+}

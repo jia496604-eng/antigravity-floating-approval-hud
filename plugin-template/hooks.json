@@ -1,0 +1,24 @@
+{
+  "floating-approval-hud": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "./bin/approval-hud --hook pre-tool-use",
+            "timeout": 300
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "./bin/approval-hud --hook stop",
+        "timeout": 15
+      }
+    ]
+  }
+}
