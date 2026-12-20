@@ -4,6 +4,26 @@
 
 > A native macOS Liquid Glass top-of-screen floating approval HUD for **Google Antigravity**. Approve or deny tool permissions without switching away from your current app or Desktop Space.
 
+## Preview / 效果预览
+
+<p align="center">
+  <img src="./assets/preview-approval-desktop.png" alt="Sandbox / High-Risk Command Approval HUD" width="540" />
+  <br />
+  <sub>桌面壁纸上方 · 沙盒外命令审批 / Sandbox command approval over desktop wallpaper</sub>
+</p>
+
+<p align="center">
+  <img src="./assets/preview-tool-call.png" alt="Tool Call Approval HUD over Light App" width="540" />
+  <br />
+  <sub>浅色应用上方 · 工具调用审批 / Tool call approval over a light app window</sub>
+</p>
+
+<p align="center">
+  <img src="./assets/preview-stop-toast.png" alt="Task Completed Floating Toast" width="480" />
+  <br />
+  <sub>任务完成顶部轻提示 / Task finished floating toast</sub>
+</p>
+
 ---
 
 <a id="简体中文"></a>
